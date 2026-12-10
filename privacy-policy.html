@@ -24,14 +24,15 @@
 <main>
 <h1>notrace</h1>
 <p class="muted">Aplikacja na Androida / Android app · <code>com.pepog.notrace</code><br>
-Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
+Obowiązuje od / Effective: 9 grudnia 2026 / December 9, 2026 (wersja aplikacji / app version 1.4)</p>
 <nav><a href="#pl">Polski</a><a href="#en">English</a></nav>
 
 <section id="pl">
 <h2>Polityka prywatności (PL)</h2>
 
 <h3>W skrócie</h3>
-<p><strong>notrace nie zbiera, nie wysyła i nie udostępnia żadnych danych.</strong> Aplikacja nie ma uprawnienia do internetu (<code>android.permission.INTERNET</code>), więc technicznie nie może niczego przesłać poza telefon. Nie ma kont użytkowników, reklam, analityki, raportów błędów ani żadnych bibliotek firm trzecich, które komunikują się z siecią. Zakup notrace Premium obsługuje w całości Google Play.</p>
+<p><strong>Twoje pliki nigdy nie opuszczają telefonu.</strong> Zdjęcia, filmy i dźwięk są przetwarzane wyłącznie na urządzeniu i nie są nigdzie wysyłane. Nie ma kont użytkowników, analityki ani raportów błędów. Zakup notrace Premium obsługuje w całości Google Play.</p>
+<p><strong>Jedyny wyjątek: reklamy, które sam zechcesz obejrzeć.</strong> Od wersji 1.4 możesz obejrzeć reklamę (Google AdMob), żeby dostać dzień Premium za darmo. Aplikacja łączy się wtedy z internetem, a Google zbiera dane opisane w sekcji „Reklamy z nagrodą”. Dopóki nie klikniesz „Obejrzyj reklamę”, aplikacja nie nawiązuje żadnych połączeń sieciowych.</p>
 
 <h3>Administrator i kontakt</h3>
 <p>Aplikację wydaje developer „pepog” (osoba prywatna). Kontakt w sprawach prywatności: <a href="mailto:pepog.apps@gmail.com">pepog.apps@gmail.com</a>.</p>
@@ -56,7 +57,14 @@ Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
   <tr><td><code>ACCESS_MEDIA_LOCATION</code></td><td>Tylko odczyt. Bez tej zgody Android ukrywa przed aplikacją współrzędne GPS zapisane w zdjęciach, więc ekran „Sprawdź” nie mógłby Ci ich pokazać. Lokalizacja jest tylko wyświetlana na ekranie; nie jest zapisywana ani wysyłana. Aplikacja nie ma dostępu do lokalizacji Twojego urządzenia.</td></tr>
   <tr><td><code>WAKE_LOCK</code></td><td>Dodawane przez bibliotekę AndroidX Media3; zapobiega uśpieniu procesora w trakcie przetwarzania filmu.</td></tr>
   <tr><td><code>com.android.vending.BILLING</code></td><td>Pozwala kupić notrace Premium (subskrypcję lub zakup jednorazowy) przez Google Play i sprawdzić, czy jest aktywne. Komunikacja odbywa się tylko z aplikacją Sklep Play na telefonie.</td></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Tylko do reklam z nagrodą, które sam włączysz. Pliki nigdy nie są wysyłane.</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Dodawane przez Google Mobile Ads SDK; używane tylko podczas wyświetlania reklamy, którą wybrałeś. Identyfikator reklamowy możesz zresetować lub usunąć w ustawieniach Androida.</td></tr>
 </table>
+
+<h3>Reklamy z nagrodą (Google AdMob)</h3>
+<p>Reklamy są całkowicie opcjonalne. Gdy klikniesz „Obejrzyj reklamę”, aplikacja wczytuje reklamę z Google AdMob (Google Ireland Limited / Google LLC). Za obejrzaną reklamę dostajesz 1 dzień Premium (maksymalnie 4 dni do przodu). Informacja, do kiedy masz Premium z reklam, jest zapisana tylko na telefonie; usunięcie aplikacji ją kasuje.</p>
+<p>Podczas wczytywania i wyświetlania reklamy pakiet Google Mobile Ads SDK automatycznie zbiera i przekazuje Google: adres IP (z którego można oszacować przybliżoną lokalizację), interakcje z reklamą i aplikacją (np. uruchomienie, dotknięcia, obejrzenie filmu), dane diagnostyczne (np. awarie, wydajność) oraz identyfikatory urządzenia (identyfikator reklamowy Androida, identyfikator App Set). Dane są szyfrowane podczas przesyłania. Google wykorzystuje je do wyświetlania i mierzenia reklam, analityki i zapobiegania oszustwom, zgodnie z <a href="https://policies.google.com/technologies/partner-sites">zasadami Google dotyczącymi danych z aplikacji partnerów</a>.</p>
+<p>W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii przed pierwszą reklamą aplikacja pokazuje formularz zgody Google (User Messaging Platform). Możesz odmówić zgody na reklamy spersonalizowane, a później zmienić decyzję w Ustawieniach → Prywatność reklam. Jeśli nie chcesz, żeby jakiekolwiek dane trafiły do Google, po prostu nie oglądaj reklam: wszystkie pozostałe funkcje działają bez internetu.</p>
 
 <h3>notrace Premium (subskrypcja lub zakup jednorazowy)</h3>
 <p>Część funkcji (m.in. filmy, dźwięk, edycja metadanych) jest dostępna w płatnej subskrypcji lub po jednorazowym zakupie. Zakup, płatność, okres próbny, odnowienia, zwroty i anulowanie obsługuje wyłącznie <strong>Google Play</strong> na zasadach <a href="https://policies.google.com/privacy">Polityki prywatności Google</a> i <a href="https://play.google.com/about/play-terms/">Warunków korzystania z Google Play</a>. notrace nie widzi danych Twojej karty ani konta płatniczego.</p>
@@ -64,10 +72,10 @@ Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
 <p>Aplikacja <strong>nie</strong> prosi o dostęp do całej galerii ani pamięci — pliki wybierasz w systemowym oknie wyboru i aplikacja dostaje dostęp tylko do nich. Nie korzysta z aparatu, mikrofonu, kontaktów, SMS, połączeń ani lokalizacji urządzenia.</p>
 
 <h3>Udostępnianie danych</h3>
-<p>Nie sprzedajemy, nie udostępniamy i nie przekazujemy żadnych danych nikomu. Pliki opuszczają aplikację tylko wtedy, gdy sam je udostępnisz innej aplikacji (np. komunikatorowi) — wtedy obowiązuje polityka prywatności tamtej aplikacji.</p>
+<p>Nie sprzedajemy Twoich danych. Jedyne dane przekazywane komukolwiek to dane zbierane przez Google podczas reklamy, którą sam włączysz (patrz „Reklamy z nagrodą”). Pliki opuszczają aplikację tylko wtedy, gdy sam je udostępnisz innej aplikacji (np. komunikatorowi) — wtedy obowiązuje polityka prywatności tamtej aplikacji.</p>
 
 <h3>Dzieci</h3>
-<p>Aplikacja nie jest skierowana do dzieci i nie zbiera danych od nikogo, w tym od dzieci.</p>
+<p>Aplikacja nie jest skierowana do dzieci poniżej 13 lat.</p>
 
 <h3>Zmiany</h3>
 <p>Jeśli polityka się zmieni, nowa wersja pojawi się pod tym adresem ze zaktualizowaną datą.</p>
@@ -77,7 +85,8 @@ Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
 <h2>Privacy Policy (EN)</h2>
 
 <h3>Summary</h3>
-<p><strong>notrace does not collect, transmit or share any data.</strong> The app has no internet permission (<code>android.permission.INTERNET</code>), so it technically cannot send anything off your phone. There are no user accounts, ads, analytics, crash reporting, or third-party libraries that talk to a network. Buying notrace Premium is handled entirely by Google Play.</p>
+<p><strong>Your files never leave your phone.</strong> Photos, videos and audio are processed only on the device and are never uploaded anywhere. There are no user accounts, analytics or crash reporting. Buying notrace Premium is handled entirely by Google Play.</p>
+<p><strong>The only exception: ads you choose to watch.</strong> Since version 1.4 you can watch an ad (Google AdMob) to get a free day of Premium. The app then connects to the internet and Google collects the data described under "Rewarded ads". Until you tap "Watch an ad", the app makes no network connections.</p>
 
 <h3>Developer and contact</h3>
 <p>The app is published by the developer "pepog" (an individual). Privacy contact: <a href="mailto:pepog.apps@gmail.com">pepog.apps@gmail.com</a>.</p>
@@ -102,7 +111,14 @@ Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
   <tr><td><code>ACCESS_MEDIA_LOCATION</code></td><td>Read-only. Without it Android hides the GPS coordinates stored in photos from the app, so the Inspect screen could not show them to you. The location is only displayed on screen; it is not stored or sent. The app has no access to your device's location.</td></tr>
   <tr><td><code>WAKE_LOCK</code></td><td>Added by the AndroidX Media3 library; keeps the CPU awake while a video is being processed.</td></tr>
   <tr><td><code>com.android.vending.BILLING</code></td><td>Lets you buy notrace Premium (a subscription or a one-time purchase) through Google Play and check whether it is active. It only talks to the Play Store app on your phone.</td></tr>
+  <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Only for the rewarded ads you start yourself. Files are never uploaded.</td></tr>
+  <tr><td><code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code>, <code>ACCESS_ADSERVICES_TOPICS</code></td><td>Added by the Google Mobile Ads SDK; used only while showing an ad you chose to watch. You can reset or delete your advertising ID in Android settings.</td></tr>
 </table>
+
+<h3>Rewarded ads (Google AdMob)</h3>
+<p>Ads are entirely optional. When you tap "Watch an ad", the app loads an ad from Google AdMob (Google Ireland Limited / Google LLC). Each watched ad gives you 1 day of Premium (up to 4 days ahead). The end date of your ad Premium is stored only on your phone; uninstalling the app erases it.</p>
+<p>While an ad is loaded and shown, the Google Mobile Ads SDK automatically collects and shares with Google: your IP address (which may be used to estimate your general location), ad and app interactions (e.g. app launch, taps, video views), diagnostic information (e.g. crashes, performance) and device identifiers (the Android advertising ID and the app set ID). The data is encrypted in transit. Google uses it to serve and measure ads, for analytics and for fraud prevention, as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+<p>In the European Economic Area, the UK and Switzerland the app shows Google's consent form (User Messaging Platform) before the first ad. You can refuse personalised ads and change your choice later in Settings → Ad privacy. If you do not want any data to go to Google, simply don't watch ads: every other feature works without the internet.</p>
 
 <h3>notrace Premium (subscription or one-time purchase)</h3>
 <p>Some features (including videos, audio and metadata editing) require a paid subscription or a one-time purchase. Purchase, payment, free trial, renewals, refunds and cancellation are handled only by <strong>Google Play</strong>, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>. notrace never sees your card or payment account details.</p>
@@ -110,10 +126,10 @@ Obowiązuje od / Effective: 1 listopada 2026 / November 1, 2026</p>
 <p>The app does <strong>not</strong> request access to your whole gallery or storage — you pick files in the system picker and the app only gets access to those. It does not use the camera, microphone, contacts, SMS, calls or device location.</p>
 
 <h3>Data sharing</h3>
-<p>We do not sell, share or transfer any data to anyone. Files leave the app only when you share them with another app (e.g. a messenger); that app's privacy policy then applies.</p>
+<p>We do not sell your data. The only data that reaches anyone is what Google collects during an ad you start yourself (see "Rewarded ads"). Files leave the app only when you share them with another app (e.g. a messenger); that app's privacy policy then applies.</p>
 
 <h3>Children</h3>
-<p>The app is not directed at children and does not collect data from anyone, including children.</p>
+<p>The app is not directed at children under 13.</p>
 
 <h3>Changes</h3>
 <p>If this policy changes, the new version will be published at this address with an updated date.</p>
